@@ -1,6 +1,22 @@
 {
   "releases": [
     {
+      "version": "1.5.1",
+      "stores": {
+        "google_play": "2026-11-25",
+        "app_store": "2026-11-25"
+      },
+      "notes": [
+        "Leaving a live game asks if the clock should keep running or take a breather.",
+        "Settings is in the live game's ⋮ menu. No need to leave the court for it.",
+        "OFF and ON come in colour now, so nobody gets subbed the wrong way.",
+        "Bigger scores on the Score tab. Steals sit beside the opponent's fouls to think about what they've done.",
+        "Reduce Motion turns off the sliding.",
+        "On tablets and the Duo, History and Teams line up with the screen beside them.",
+        "The usual bug squashing."
+      ]
+    },
+    {
       "version": "1.5.0",
       "stores": {
         "google_play": "2026-11-17",
