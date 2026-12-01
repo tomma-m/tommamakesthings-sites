@@ -66,7 +66,8 @@
         "The sub strip counts down to the next planned sub. It reads NEXT SUB, turns green with WINDOW OPEN when it's time to make the sub, and turns red with OVERDUE if the window passes.",
         "To see who comes off and who goes on without tapping the strip, turn on Settings → App settings → Show who's in the next sub. It shows first names, or jersey numbers if you choose Numbers.",
         "As the window opens the phone gives a short vibration. At the planned time it vibrates and plays a tone, and if the window passes without the sub, the tone and vibration repeat every 10 seconds by default. Tap Snooze to quiet the alert for a minute.",
-        "Change these in Settings → App settings. The Sub alerts card sets the window around each planned sub, Haptics controls the vibration, and Sound alerts controls the tone, how often the alert repeats, and Play through silent mode, which is off by default."
+        "Change these in Settings → App settings. The Sub alerts card sets the window around each planned sub, Haptics controls the vibration, and Sound alerts controls the tone, how often the alert repeats, and Play through silent mode, which is off by default.",
+        "For a stronger buzz, turn on Settings → App settings → Haptics → Ringer-style sub buzz. It takes over from the Sub alerts buzz, and also rings at term-end if Term-end buzz is on. It's free and off by default. Choosing a different alert tone is part of Premium (see Premium)."
       ]
     },
     {
@@ -180,6 +181,17 @@
         "Everything you enter is stored on your phone. There's no account and no cloud sync, and Sideline Hero never sends your data anywhere. It only leaves the phone if you share or export it yourself, or if your phone's own backup includes app data.",
         "To wipe it, go to Settings → App settings → Your data, tap Erase all data and type RESET to confirm. Deleting the app also removes everything it stored on the phone.",
         "Your data only moves to a new phone if your phone's own backup, such as iCloud or Google, includes app data."
+      ]
+    },
+    {
+      "id": "premium",
+      "title": "Premium",
+      "body": [
+        "Sideline Hero is free, with small banner ads. Premium removes the ads and lets you choose your own sub alert tone. New Premium features will be added as they're released. It's a yearly subscription or a one-off lifetime purchase, and you can see both prices and buy under Settings → Premium.",
+        "To choose the alert tone, go to Settings → App settings → Sound alerts and tap Sub alert tone. On Android you pick from your phone's own notification sounds. On iPhone you pick from 13 tones that come with the app. Without Premium the row shows a Premium badge, and tapping it shows what Premium includes.",
+        "The tone you choose is for sub alerts. The end of a period keeps its own sound. If a sound you picked on Android is later removed from the phone, the app plays its standard tone instead.",
+        "Everything else stays free, including fair rotations, the live game, alerts, stats, history and team files. Ringer-style sub buzz is free too (Settings → App settings → Haptics).",
+        "If you've already bought Premium on another phone, or reinstalled the app, tap Restore purchases under Settings → Premium."
       ]
     }
   ]

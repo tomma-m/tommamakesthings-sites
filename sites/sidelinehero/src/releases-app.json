@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "1.6.0",
+      "stores": {
+        "google_play": "2026-12-02",
+        "app_store": "2026-12-02"
+      },
+      "notes": [
+        "Premium coaches can choose the sub alert tone. On Android, pick any of the phone's own notification sounds. On iPhone, pick from 13 tones. Pick the one you'll hear.",
+        "Ringer-style sub buzz: a longer vibration that's hard to miss, free in Settings → App settings → Haptics. Off until you turn it on.",
+        "Premium now has its own card in Settings.",
+        "The end of a period now rings a bell. Ding ding, no refs required.",
+        "The usual bug squashing."
+      ]
+    },
+    {
       "version": "1.5.1",
       "stores": {
         "google_play": "2026-11-25",
