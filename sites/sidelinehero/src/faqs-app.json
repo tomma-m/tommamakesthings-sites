@@ -184,6 +184,13 @@
       ]
     },
     {
+      "id": "app-icon",
+      "title": "Can I change the app icon?",
+      "body": [
+        "Yes. Go to Settings → App settings → App icon and pick one. Classic is always there to switch back to. Near some holidays the app offers that holiday's icon once; it never changes the icon on its own. On iPhone, iOS shows a short message each time the icon changes. On Android the app closes to change the icon; open it again from your home screen."
+      ]
+    },
+    {
       "id": "premium",
       "title": "Premium",
       "body": [

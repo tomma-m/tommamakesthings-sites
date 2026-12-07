@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "1.7.0",
+      "stores": {
+        "google_play": "2026-12-06",
+        "app_store": "2026-12-06"
+      },
+      "notes": [
+        "Pick your own app icon in Settings → App settings → App icon. Free. Near Christmas you'll get an offer for the Santa hat.",
+        "The Duo in portrait is one column, just like a phone.",
+        "At full time, the overtime card tidies itself to \"Extra time: counted (01:40) · Change\".",
+        "Edit final score fits short screens, Us and Them side by side.",
+        "Export dates use your local day, not Greenwich's.",
+        "The usual bug squashing."
+      ]
+    },
+    {
       "version": "1.6.0",
       "stores": {
         "google_play": "2026-12-02",
