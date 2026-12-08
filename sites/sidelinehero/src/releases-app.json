@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "1.7.1",
+      "stores": {
+        "google_play": "2026-12-09",
+        "app_store": "2026-12-09"
+      },
+      "notes": [
+        "A tidier Teams list: swipe a team to delete it. Edit it from inside the team.",
+        "After a full game, the app may ask for a rating. Once per update, never mid-game.",
+        "The Clock paused bar keeps clear of Undo.",
+        "The usual bug squashing."
+      ]
+    },
+    {
       "version": "1.7.0",
       "stores": {
         "google_play": "2026-12-06",
